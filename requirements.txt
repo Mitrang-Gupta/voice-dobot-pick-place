@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pyaudio
+groq
+langchain-groq
+langchain-core
+pydobot

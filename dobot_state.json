@@ -1,0 +1,306 @@
+{
+  "gripper_status": "EMPTY",
+  "holding_block": null,
+  "blocks": {
+    "blue_1": {
+      "color": "blue",
+      "id": 1,
+      "pixel_x": null,
+      "pixel_y": null,
+      "original_x": 242,
+      "original_y": 114,
+      "current_position": {
+        "x": null,
+        "y": null,
+        "z": null
+      },
+      "stack_level": 0,
+      "blocks_below": []
+    },
+    "green_1": {
+      "color": "green",
+      "id": 1,
+      "pixel_x": 77,
+      "pixel_y": 293,
+      "original_x": 325,
+      "original_y": 183,
+      "current_position": {
+        "x": 243,
+        "y": 230,
+        "z": 0.0
+      },
+      "stack_level": 0,
+      "blocks_below": []
+    },
+    "red_1": {
+      "color": "red",
+      "id": 1,
+      "pixel_x": 272,
+      "pixel_y": 359,
+      "original_x": 393,
+      "original_y": 232,
+      "current_position": {
+        "x": 393,
+        "y": 232,
+        "z": 0
+      },
+      "stack_level": 0,
+      "blocks_below": []
+    },
+    "yellow_1": {
+      "color": "yellow",
+      "id": 1,
+      "pixel_x": 207,
+      "pixel_y": 342,
+      "original_x": 174,
+      "original_y": 285,
+      "current_position": {
+        "x": 156,
+        "y": 430,
+        "z": 0.0
+      },
+      "stack_level": 0,
+      "blocks_below": []
+    },
+    "blue_2": {
+      "color": "blue",
+      "id": 2,
+      "pixel_x": 96,
+      "pixel_y": 464,
+      "original_x": 282,
+      "original_y": 354,
+      "current_position": {
+        "x": 190,
+        "y": 405,
+        "z": 35.8
+      },
+      "stack_level": 2,
+      "blocks_below": [
+        "blue_1",
+        "blue_2"
+      ]
+    },
+    "yellow_2": {
+      "color": "yellow",
+      "id": 2,
+      "pixel_x": 134,
+      "pixel_y": 378,
+      "original_x": 213,
+      "original_y": 416,
+      "current_position": {
+        "x": 156,
+        "y": 430,
+        "z": 35.8
+      },
+      "stack_level": 2,
+      "blocks_below": [
+        "yellow_1",
+        "yellow_2",
+        "blue_1"
+      ]
+    },
+    "yellow_3": {
+      "color": "yellow",
+      "id": 3,
+      "pixel_x": 542,
+      "pixel_y": 383,
+      "original_x": 542,
+      "original_y": 383,
+      "current_position": {
+        "x": 542,
+        "y": 383,
+        "z": 0
+      },
+      "stack_level": 0,
+      "blocks_below": []
+    }
+  },
+  "conversation_history": [
+    {
+      "prompt": "Pick up the red block and place it on the green block.",
+      "action": "Success",
+      "timestamp": "2025-11-24T13:48:44.609661",
+      "details": {
+        "code_length": 686,
+        "input_type": "voice"
+      }
+    },
+    {
+      "prompt": "Make a circle with these three blocks.",
+      "action": "Failed",
+      "timestamp": "2025-11-24T13:49:11.940812",
+      "details": {}
+    },
+    {
+      "prompt": "Pick up the yellow block and place it on the green block.",
+      "action": "Success",
+      "timestamp": "2025-11-24T15:01:28.042830",
+      "details": {
+        "code_length": 693,
+        "input_type": "voice"
+      }
+    },
+    {
+      "prompt": "Pick up the same yellow block and put it back to its original position.",
+      "action": "Failed",
+      "timestamp": "2025-11-24T15:01:52.908043",
+      "details": {}
+    },
+    {
+      "prompt": "Pick up the blue block and place it on the stacked yellow block.",
+      "action": "Success",
+      "timestamp": "2025-11-24T15:02:23.067146",
+      "details": {
+        "code_length": 737,
+        "input_type": "voice"
+      }
+    },
+    {
+      "prompt": "pick up the small red block and place it on the blue block",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:41:18.338265",
+      "details": {
+        "code_length": 769,
+        "input_type": "text"
+      }
+    },
+    {
+      "prompt": "reverse the previous command",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:41:50.386371",
+      "details": {
+        "code_length": 672,
+        "input_type": "text"
+      }
+    },
+    {
+      "prompt": "pick up the yellow block and place it on the red block",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:42:25.277845",
+      "details": {
+        "code_length": 763,
+        "input_type": "text"
+      }
+    },
+    {
+      "prompt": "pick up green block 1 and place it on green block 2",
+      "action": "Failed",
+      "timestamp": "2025-12-01T14:46:34.636402",
+      "details": {}
+    },
+    {
+      "prompt": "place the green block to its original position",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:47:00.831544",
+      "details": {
+        "code_length": 862,
+        "input_type": "text"
+      }
+    },
+    {
+      "prompt": "Pick up one of the other blocks and place it on the blue block.",
+      "action": "Failed",
+      "timestamp": "2025-12-01T14:47:24.256628",
+      "details": {}
+    },
+    {
+      "prompt": "Pick up a yellow block and place it on the blue block.",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:48:27.540411",
+      "details": {
+        "code_length": 686,
+        "input_type": "voice"
+      }
+    },
+    {
+      "prompt": "Now, you can pack up a arrow block and place it on the blue block.",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:49:13.232356",
+      "details": {
+        "code_length": 701,
+        "input_type": "voice"
+      }
+    },
+    {
+      "prompt": "stack 2 yelow blocks together and on top place the blue block4",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:50:28.148222",
+      "details": {
+        "code_length": 2418,
+        "input_type": "text"
+      }
+    },
+    {
+      "prompt": "take the cpprdinates again",
+      "action": "Failed",
+      "timestamp": "2025-12-01T14:50:46.010419",
+      "details": {}
+    },
+    {
+      "prompt": "record the coordinates again",
+      "action": "Failed",
+      "timestamp": "2025-12-01T14:51:00.055049",
+      "details": {}
+    },
+    {
+      "prompt": "take a blue and place it on yellow",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:51:31.992987",
+      "details": {
+        "code_length": 692,
+        "input_type": "text"
+      }
+    },
+    {
+      "prompt": "stack 2 blue blocks together",
+      "action": "Success",
+      "timestamp": "2025-12-01T14:52:16.295325",
+      "details": {
+        "code_length": 1400,
+        "input_type": "text"
+      }
+    },
+    {
+      "prompt": "exit and delete all data",
+      "action": "Failed",
+      "timestamp": "2025-12-01T14:52:30.429613",
+      "details": {}
+    }
+  ],
+  "stack_map": {
+    "240,120": [
+      "blue_1",
+      "yellow_1"
+    ],
+    "330,180": [
+      "green_1"
+    ],
+    "390,240": [
+      "red_1"
+    ],
+    "270,360": [
+      "blue_2"
+    ],
+    "240,240": [
+      "green_1"
+    ],
+    "150,420": [
+      "yellow_1",
+      "yellow_2",
+      "blue_1"
+    ],
+    "180,390": [
+      "blue_1"
+    ],
+    "180,420": [
+      "blue_1",
+      "blue_2"
+    ]
+  },
+  "last_place_location": {
+    "x": 190,
+    "y": 405,
+    "z": 35.8
+  },
+  "timestamp": "2025-12-01T14:52:30.429642"
+}
